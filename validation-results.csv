@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid dataset accepted; no validation errors,Accepted; 160 rows; 0 errors,PASS,working-data.csv; validator returned zero errors
+T02,Missing or empty input,Empty input rejected with a clear message,Rejected; Input is empty or missing,PASS,Empty DataFrame test
+T03,Constraint violation,Negative raw_count rejected,Rejected; raw_count violates numeric range constraint,PASS,Synthetic in-memory copy; source unchanged

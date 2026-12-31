@@ -1,0 +1,5 @@
+Original input: practice-data-original.csv
+SHA-256: 9d2e5ee3c655d258f3e030ef04359aa374d06d8130924bfdba613a755d16c9b8
+Rows: 160
+Columns: 5
+Working copy: unchanged values; saved separately.
